@@ -1,8 +1,3 @@
-
----
-title:   React 发布npm插件库
----
-
 @(作者)[腾宇]
 > 技术栈：  react + less + webpack + babel
 > 模板地址：https://github.com/gengbingbing/react-npm-template.git
